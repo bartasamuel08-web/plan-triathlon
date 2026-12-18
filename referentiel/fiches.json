@@ -1,0 +1,2003 @@
+[
+ {
+  "id": "Z1",
+  "theme": "Zones et tests",
+  "titre": "Trois zones calées sur deux seuils",
+  "niveau": "B",
+  "regle": "Définir trois zones à partir de deux seuils mesurés dans chaque sport. Ne pas prescrire à partir d'un pourcentage fixe de FCmax ou de VO2max.",
+  "moteur": "Stocker deux seuils par sport. Sans test, rester sur le ressenti (Z5) et demander un test avant toute séance dure chiffrée.",
+  "parametres": [
+   {
+    "nom": "Zone 1",
+    "M": "sous le seuil 1",
+    "70.3": "sous le seuil 1",
+    "origine": "etude"
+   },
+   {
+    "nom": "Zone 2",
+    "M": "entre les seuils 1 et 2",
+    "70.3": "entre les seuils 1 et 2",
+    "origine": "etude"
+   },
+   {
+    "nom": "Zone 3",
+    "M": "au-dessus du seuil 2",
+    "70.3": "au-dessus du seuil 2",
+    "origine": "etude"
+   },
+   {
+    "nom": "Refaire les tests",
+    "M": "toutes les 6 à 8 semaines",
+    "70.3": "toutes les 6 à 8 semaines",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "32729096",
+    "constat": "Revue critique : un pourcentage fixe d'une valeur maximale a peu de mérite pour cibler un domaine d'intensité. La puissance et la vitesse critiques sont les mieux étayées pour séparer les domaines lourd et sévère."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les auteurs notent qu'il manque des essais montrant que la méthode de prescription change les progrès à long terme.",
+  "exclusions": "",
+  "idee_recue": "« 220 moins l'âge » ou un % de FCmax suffit pour fixer les zones.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "Z2",
+  "theme": "Zones et tests",
+  "titre": "Test vélo : 20 minutes, avec sa marge d'erreur",
+  "niveau": "B",
+  "regle": "Estimer le seuil 2 par un test de 20 min (95 % de la puissance moyenne), et l'afficher comme une fourchette et non comme une valeur exacte.",
+  "moteur": "seuil = 0,95 × P20. Corriger ensuite selon la réussite réelle des séances au seuil.",
+  "parametres": [
+   {
+    "nom": "Coefficient sur P20",
+    "M": "0,95",
+    "70.3": "0,95",
+    "origine": "etude"
+   },
+   {
+    "nom": "Marge affichée",
+    "M": "± 5 %",
+    "70.3": "± 5 %",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "30676826",
+    "constat": "15 cyclistes : biais de 1.4 % ± 9.2 % par rapport à l'état stable maximal de lactate, erreur type 4.7 %."
+   },
+   {
+    "pmid": "29745765",
+    "constat": "Bonne estimation du seuil chez les entraînés, mais sous-estimation chez les récréatifs (biais -6.5 %)."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "29801189",
+    "constat": "Limites d'accord larges avec le seuil individuel. Tenir la puissance du test de 20 min a duré 50.9 ± 15.7 min en moyenne, pas une heure pour tous."
+   }
+  ],
+  "limites": "Petits échantillons, presque uniquement des hommes.",
+  "exclusions": "",
+  "idee_recue": "La FTP est exactement la puissance tenable une heure.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "Z3",
+  "theme": "Zones et tests",
+  "titre": "Test natation : vitesse critique 400 m + 200 m",
+  "niveau": "B",
+  "regle": "Calculer la vitesse critique à partir de deux chronos maximaux et l'utiliser comme repère proche du seuil 2, jamais comme une allure d'endurance.",
+  "moteur": "CSS = 200 / (T400 − T200). Allure au 100 m = 100 / CSS.",
+  "parametres": [
+   {
+    "nom": "Distances du test",
+    "M": "400 m et 200 m",
+    "70.3": "400 m et 200 m",
+    "origine": "usage"
+   },
+   {
+    "nom": "Décalage des séances d'endurance",
+    "M": "CSS + 6 à 10 s/100 m",
+    "70.3": "CSS + 6 à 10 s/100 m",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "8425518",
+    "constat": "À 100 % de la vitesse critique, le lactate reste stable vers 3.2 mmol/l. À 102 %, il monte progressivement."
+   },
+   {
+    "pmid": "10950447",
+    "constat": "Chez des triathlètes élites, deux chronos quelconques suffisent pour la calculer."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "10950447",
+    "constat": "La vitesse critique est plus rapide que le premier seuil de lactate (1.23 contre 1.15 m/s) : elle ne peut pas servir d'allure facile."
+   }
+  ],
+  "limites": "Études anciennes et petites, en bassin. L'eau libre et la combinaison changent l'allure.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "Z4",
+  "theme": "Zones et tests",
+  "titre": "Test course : vitesse critique",
+  "niveau": "B",
+  "regle": "Estimer la vitesse critique à partir de deux ou trois efforts maximaux de durées différentes, ou de l'historique de course.",
+  "moteur": "Régression distance-temps sur les meilleurs efforts récents de 3 à 20 min. Seuil 1 provisoire = 82 % de la vitesse critique, à corriger par le test de la parole.",
+  "parametres": [
+   {
+    "nom": "Seuil 1 provisoire",
+    "M": "82 % de la vitesse critique",
+    "70.3": "82 % de la vitesse critique",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Durée des efforts",
+    "M": "3 à 20 min",
+    "70.3": "3 à 20 min",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "32729096",
+    "constat": "La vitesse critique est l'un des rares repères validés pour séparer les domaines lourd et sévère."
+   },
+   {
+    "pmid": "39616560",
+    "constat": "Étude sur des marathoniens : la limite zone 1 / zone 2 y est supposée à 82.3 % de la vitesse critique."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les 82,3 % sont une hypothèse de calcul des auteurs, pas une mesure individuelle.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "Z5",
+  "theme": "Zones et tests",
+  "titre": "Ressenti et test de la parole",
+  "niveau": "B",
+  "regle": "Toujours associer une cible de ressenti à la cible chiffrée. Si les deux se contredisent, le ressenti l'emporte sur les séances faciles.",
+  "moteur": "Chaque séance porte une cible de RPE. Écart répété : proposer un nouveau test.",
+  "parametres": [
+   {
+    "nom": "Seuil 1 (échelle 6-20)",
+    "M": "10 à 11",
+    "70.3": "10 à 11",
+    "origine": "etude"
+   },
+   {
+    "nom": "Seuil 2 (échelle 6-20)",
+    "M": "13 à 15",
+    "70.3": "13 à 15",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "35507232",
+    "constat": "Le test de la parole et le RPE sont valides pour les deux seuils : RPE 10-11 pour le premier, 13-15 pour le second."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Revue narrative. Le ressenti demande quelques semaines d'apprentissage.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "Z6",
+  "theme": "Zones et tests",
+  "titre": "DFA-alpha1 : pas comme juge unique",
+  "niveau": "B",
+  "regle": "Ne pas fixer les seuils d'un athlète avec les valeurs universelles de DFA-alpha1 (0,75 et 0,50).",
+  "moteur": "Non implémenté. Au mieux, une courbe d'information.",
+  "parametres": [
+   {
+    "nom": "Usage",
+    "M": "aucun",
+    "70.3": "aucun",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "42879206",
+    "constat": "Valeurs moyennes proches de 0.75 et 0.50 dans les trois sports, mais dispersion individuelle trop forte pour situer les seuils d'une personne."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Une étude de petite taille, lue en résumé.",
+  "exclusions": "",
+  "idee_recue": "Une ceinture cardio et le DFA-alpha1 remplacent un test.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "I1",
+  "theme": "Intensité",
+  "titre": "Répartition pyramidale par défaut",
+  "niveau": "A",
+  "regle": "Faire l'essentiel du temps en zone 1, puis moins en zone 2 et encore moins en zone 3. Le modèle polarisé reste une option, pas une supériorité établie.",
+  "moteur": "Contrôler la répartition du temps en zones sur 4 semaines glissantes, pas séance par séance.",
+  "parametres": [
+   {
+    "nom": "Zone 1",
+    "M": "75 à 85 %",
+    "70.3": "78 à 88 %",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Zone 2",
+    "M": "10 à 18 %",
+    "70.3": "10 à 18 %",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Zone 3",
+    "M": "5 à 10 %",
+    "70.3": "2 à 6 %",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "39888556",
+    "constat": "Méta-analyse en réseau, 13 études, 348 athlètes : pas de différence entre polarisé et pyramidal, ni sur la VO2max (SMD -0.06) ni sur le contre-la-montre (SMD -0.05). Les récréatifs progresseraient davantage en pyramidal."
+   },
+   {
+    "pmid": "31827355",
+    "constat": "Amateurs préparant un half : le groupe pyramidal a passé 77.9 % / 18.8 % / 3.3 % du temps dans les zones 1, 2 et 3. Plus de temps en zone 2 allait avec une meilleure course."
+   },
+   {
+    "pmid": "39616560",
+    "constat": "Plus de 80 % des marathoniens les plus rapides ont une répartition pyramidale."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "38717713",
+    "constat": "Le polarisé améliore un peu plus le VO2peak, surtout sur moins de 12 semaines et chez les très entraînés. Aucun avantage sur le contre-la-montre (SMD -0.01)."
+   },
+   {
+    "pmid": "41765005",
+    "constat": "Coureurs récréatifs : le volume en zone 2 est associé à de meilleures performances."
+   }
+  ],
+  "limites": "L'avantage du pyramidal chez les amateurs vient d'un sous-groupe. Les liens avec la performance sont souvent des corrélations.",
+  "exclusions": "",
+  "idee_recue": "Le 80/20 polarisé est prouvé meilleur et la zone 2 est une « zone morte ».",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "I2",
+  "theme": "Intensité",
+  "titre": "Du pyramidal vers le plus spécifique",
+  "niveau": "B",
+  "regle": "Garder la base pyramidale, puis orienter les séances dures vers les besoins de la course : davantage de zone 3 pour le M, davantage d'allure course en zone 2 pour le 70.3.",
+  "moteur": "Changement de dominante au début du bloc spécifique, sans augmenter la charge totale la même semaine.",
+  "parametres": [
+   {
+    "nom": "Début du bloc spécifique",
+    "M": "8 semaines avant",
+    "70.3": "10 semaines avant",
+    "origine": "usage"
+   },
+   {
+    "nom": "Dominante dure",
+    "M": "zone 3 et seuil 2",
+    "70.3": "haut de zone 1 et zone 2",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "34792817",
+    "constat": "Coureurs bien entraînés, 16 semaines : passer du pyramidal au polarisé a donné les plus gros gains, dont environ 1.5 % sur 5 km."
+   },
+   {
+    "pmid": "31827355",
+    "constat": "Pour un half, le temps passé en zone 2 allait avec un meilleur résultat."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Un seul essai, sur 5 km en course à pied. Le choix pour le 70.3 est une extrapolation.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "I3",
+  "theme": "Intensité",
+  "titre": "Plafonner les séances dures",
+  "niveau": "B",
+  "regle": "Limiter le nombre de séances dures et ne jamais ajouter d'intensité pour rattraper du volume manqué.",
+  "moteur": "Compter comme dure toute séance avec au moins 10 min cumulées au-dessus du seuil 2 ou 20 min en zone 2. Séparer deux séances dures de course d'au moins 48 h.",
+  "parametres": [
+   {
+    "nom": "Séances dures par semaine, tous sports",
+    "M": "2 à 3",
+    "70.3": "2 à 3",
+    "origine": "usage"
+   },
+   {
+    "nom": "Séances dures de course à pied",
+    "M": "1 à 2",
+    "70.3": "1",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "36001410",
+    "constat": "Triathlètes récréatifs avant un M : plus de temps à haute intensité allait avec moins de progrès, voire des baisses, dans la discipline concernée (r = 0.81 à 0.90)."
+   },
+   {
+    "pmid": "30080432",
+    "constat": "4 semaines à volume réduit avec 2 séances de HIIT par semaine : VO2max et seuils en hausse, mais temps de vélo et de course inchangés."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "29655762",
+    "constat": "Sur quatre semaines, les groupes intensité et volume ont eu des progrès similaires."
+   }
+  ],
+  "limites": "L'étude sur le M ne compte que 7 athlètes. Les plafonds exacts relèvent de l'usage.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "I4",
+  "theme": "Intensité",
+  "titre": "Formats d'intervalles",
+  "niveau": "B",
+  "regle": "Alterner intervalles longs et intervalles courts. Les longs sont prioritaires à vélo quand on cherche un bénéfice sur la course à pied.",
+  "moteur": "Bibliothèque de séances exportables. Progresser d'abord par la durée totale d'effort, puis par la puissance.",
+  "parametres": [
+   {
+    "nom": "Intervalles longs",
+    "M": "5 à 8 × 4 à 5 min",
+    "70.3": "4 à 6 × 5 min, puis 3 × 10 à 15 min au seuil",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Intervalles courts",
+    "M": "3 séries de 9 à 13 × 30 s / 15 s",
+    "70.3": "en début de préparation",
+    "origine": "usage"
+   },
+   {
+    "nom": "Temps total en zone 3",
+    "M": "16 à 35 min",
+    "70.3": "16 à 30 min",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "26243014",
+    "constat": "Méta-analyse : le HIIT augmente un peu plus la VO2max que l'endurance continue (+1.2 ml/kg/min), avec un petit bonus pour les répétitions plus longues."
+   },
+   {
+    "pmid": "24206175",
+    "constat": "Triathlètes : les intervalles longs (6-8 × 5 min) et courts ont amélioré le vélo. Seuls les longs ont nettement réduit le temps du 5 km enchaîné (64 ± 59 s)."
+   },
+   {
+    "pmid": "24382021",
+    "constat": "Cyclistes : à effort égal, les intervalles courts ont donné +8.7 % de VO2max contre +2.6 % pour les longs."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "31977120",
+    "constat": "Cyclistes élites : avantage aux intervalles courts sur 20 min (+4.7 % contre -1.4 %), ce qui contredit la priorité aux longs."
+   }
+  ],
+  "limites": "Essais de 9 à 20 personnes. La contradiction court/long n'est pas tranchée, d'où l'alternance.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "I5",
+  "theme": "Intensité",
+  "titre": "Vélo à basse cadence : facultatif",
+  "niveau": "B",
+  "regle": "Ne pas imposer de travail en force à basse cadence. Le proposer seulement par goût ou pour préparer un parcours vallonné.",
+  "moteur": "Désactivé par défaut. Interdit en cas de douleur au genou.",
+  "parametres": [
+   {
+    "nom": "Cadence si activé",
+    "M": "50 à 70 tr/min",
+    "70.3": "50 à 70 tr/min",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "39536034",
+    "constat": "Cyclistes femmes entraînées : intervalles très intenses à basse cadence plus efficaces sur la puissance aérobie et la VO2max qu'à cadence libre."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "24550843",
+    "constat": "Vétérans entraînés, 12 semaines à 40 tr/min et intensité modérée : aucun gain, alors que la cadence libre a progressé."
+   }
+  ],
+  "limites": "Deux essais opposés, à des intensités différentes.",
+  "exclusions": "",
+  "idee_recue": "Le travail en force à 50 tr/min est indispensable en triathlon.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V1",
+  "theme": "Volume et structure",
+  "titre": "Volume hebdomadaire",
+  "niveau": "B",
+  "regle": "Choisir le volume que l'athlète peut tenir des mois durant. Partir de son volume réel des 6 dernières semaines, pas de son objectif.",
+  "moteur": "Volume de départ = médiane des 6 dernières semaines. Plafond = heures réellement disponibles. Signaler l'objectif irréaliste au lieu de gonfler le plan.",
+  "parametres": [
+   {
+    "nom": "Volume utile",
+    "M": "5 à 9 h",
+    "70.3": "6,5 à 11,5 h",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Durée de préparation",
+    "M": "12 à 16 semaines",
+    "70.3": "20 à 24 semaines",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "42467690",
+    "constat": "Revue systématique sur le 70.3 (86 études) : préparation typique de 20 à 24 semaines à 6.5-11.5 h par semaine pour les récréatifs."
+   },
+   {
+    "pmid": "39616560",
+    "constat": "En marathon, les plus rapides font plus de trois fois le volume des plus lents, surtout en ajoutant de la zone 1."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "23707141",
+    "constat": "Half : volume moyen de 13.9 ± 5.4 h par semaine, sans différence entre les rapides et les lents."
+   },
+   {
+    "pmid": "33516745",
+    "constat": "Ironman : plus de 20 h par semaine ne fait pas mieux que jusqu'à 14 h."
+   }
+  ],
+  "limites": "Les heures du 70.3 décrivent une pratique courante qui fonctionne, pas un optimum testé. Celles du M sont extrapolées.",
+  "exclusions": "",
+  "idee_recue": "Plus d'heures donne toujours un meilleur résultat.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V2",
+  "theme": "Volume et structure",
+  "titre": "Répartition entre les sports",
+  "niveau": "B",
+  "regle": "Donner la plus grande part au vélo sur 70.3. Sur M, donner un poids plus fort à la natation. Corriger ensuite selon le point faible de l'athlète.",
+  "moteur": "Partir des parts ci-contre, puis déplacer jusqu'à 10 points vers la discipline au plus gros potentiel de gain en minutes.",
+  "parametres": [
+   {
+    "nom": "Natation",
+    "M": "20 à 25 % du temps",
+    "70.3": "15 à 20 % du temps",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Vélo",
+    "M": "40 à 45 %",
+    "70.3": "50 à 55 %",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Course à pied",
+    "M": "30 à 35 %",
+    "70.3": "25 à 30 %",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Séances minimum par sport",
+    "M": "2",
+    "70.3": "2",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "34025447",
+    "constat": "16 667 résultats : meilleur prédicteur du temps total = natation sur M, vélo sur 70.3."
+   },
+   {
+    "pmid": "38390230",
+    "constat": "Professionnels en 70.3 : corrélation avec le temps final de 0.85 pour le vélo, contre 0.46 à 0.63 pour la natation."
+   },
+   {
+    "pmid": "37460563",
+    "constat": "823 459 athlètes amateurs en 70.3 : vélo et course à pied prédisent mieux le résultat que la natation."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Prédire un classement ne dit pas où l'entraînement rapporte le plus. Les pourcentages sont nos choix.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V3",
+  "theme": "Volume et structure",
+  "titre": "Aucune sortie course au-delà de +10 % de la plus longue",
+  "niveau": "B",
+  "regle": "Ne jamais prescrire une sortie à pied dépassant de plus de 10 % la plus longue des 30 derniers jours.",
+  "moteur": "Contrainte dure : distance ≤ 1,10 × max(30 j). Sans historique, partir d'une distance déclarée facile et confirmée.",
+  "parametres": [
+   {
+    "nom": "Rapport maximal à la plus longue sortie sur 30 j",
+    "M": "1,10",
+    "70.3": "1,10",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "40623829",
+    "constat": "5205 coureurs, 588 071 séances : au-delà de 10 %, les blessures augmentent (rapport de 1.64 entre 10 et 30 %, 2.28 au-delà de 100 %)."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "32421886",
+    "constat": "Préparation de semi et marathon : pas de lien trouvé entre volume, plus longue sortie et blessures."
+   }
+  ],
+  "limites": "Étude observationnelle, blessures déclarées par les coureurs, pas de triathlètes. Le lien n'est pas prouvé causal.",
+  "exclusions": "",
+  "idee_recue": "La règle des 10 % s'applique au kilométrage de la semaine.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V4",
+  "theme": "Volume et structure",
+  "titre": "Progression hebdomadaire sans ratio magique",
+  "niveau": "B",
+  "regle": "Surveiller la hausse du volume de course, mais ne pas piloter le risque de blessure avec le ratio aigu/chronique (ACWR).",
+  "moteur": "Alerte si le volume de course dépasse +30 % sur 2 semaines. Ne pas afficher d'ACWR ni de « zone de sécurité ».",
+  "parametres": [
+   {
+    "nom": "Alerte course sur 2 semaines",
+    "M": "+30 %",
+    "70.3": "+30 %",
+    "origine": "etude"
+   },
+   {
+    "nom": "Hausse visée par semaine",
+    "M": "5 à 10 %",
+    "70.3": "5 à 10 %",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "32502973",
+    "constat": "Aucune preuve ne soutient l'usage de l'ACWR pour réduire les blessures ; le ratio crée des artefacts statistiques."
+   },
+   {
+    "pmid": "25155475",
+    "constat": "Coureurs débutants : plus de 30 % de hausse sur 2 semaines, tendance à plus de blessures liées à la distance (HR 1.59, p = .07)."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "40623829",
+    "constat": "Aucun lien trouvé avec la variation d'une semaine à l'autre."
+   }
+  ],
+  "limites": "Le seuil de 30 % n'atteint pas la significativité : c'est une alerte, pas une interdiction.",
+  "exclusions": "",
+  "idee_recue": "Un ACWR entre 0,8 et 1,3 protège des blessures.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V5",
+  "theme": "Volume et structure",
+  "titre": "Sorties longues et résistance à la fatigue",
+  "niveau": "C",
+  "regle": "Allonger progressivement les sorties longues, puis y placer du travail à l'allure course sur la fin.",
+  "moteur": "La sortie longue course respecte toujours V3. L'allure course n'apparaît que dans le bloc spécifique.",
+  "parametres": [
+   {
+    "nom": "Sortie vélo longue, maximum",
+    "M": "2 h à 2 h 30",
+    "70.3": "3 h à 4 h",
+    "origine": "usage"
+   },
+   {
+    "nom": "Sortie course longue, maximum",
+    "M": "1 h 15 à 1 h 30",
+    "70.3": "1 h 45 à 2 h",
+    "origine": "usage"
+   },
+   {
+    "nom": "Allure course en fin de sortie",
+    "M": "20 à 40 min",
+    "70.3": "30 à 75 min",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "40024804",
+    "constat": "Revue : régularité, volume accumulé sur des années et blocs à allure course en fin de sortie pourraient améliorer la résistance à la fatigue ; les données sont rares."
+   },
+   {
+    "pmid": "32421886",
+    "constat": "Semi-marathoniens : plus de 32 km par semaine et une sortie de plus de 21 km sont associés à un meilleur temps et à une moindre baisse d'allure."
+   },
+   {
+    "pmid": "35511416",
+    "constat": "82 303 marathoniens : la résistance à la fatigue varie beaucoup et améliore la prédiction du résultat."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les durées sont de l'usage d'entraîneur. Courir 21 km seul n'est pas nécessaire pour un 70.3 selon ces données : l'association vient de coureurs purs.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V6",
+  "theme": "Volume et structure",
+  "titre": "Enchaînements vélo-course",
+  "niveau": "B",
+  "regle": "Programmer des enchaînements courts et réguliers pour apprendre la transition, sans en attendre un gain de forme supérieur.",
+  "moteur": "Un enchaînement remplace une course facile, il ne s'ajoute pas. Compter sa distance dans V3.",
+  "parametres": [
+   {
+    "nom": "Fréquence en bloc spécifique",
+    "M": "1 par semaine",
+    "70.3": "1 par semaine",
+    "origine": "usage"
+   },
+   {
+    "nom": "Course après vélo",
+    "M": "10 à 20 min",
+    "70.3": "15 à 40 min",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "12230335",
+    "constat": "6 semaines d'enchaînements : pas de gain global supérieur, mais une transition et un premier tour nettement plus rapides (-11.2 s contre -1.2 s)."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "35871903",
+    "constat": "Revue de 39 études : effets de la course après vélo contradictoires, et stratégie d'amélioration non établie."
+   }
+  ],
+  "limites": "Petit essai chez des compétiteurs.",
+  "exclusions": "",
+  "idee_recue": "Les enchaînements hebdomadaires sont la clé de la course à pied en triathlon.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V7",
+  "theme": "Volume et structure",
+  "titre": "Semaines allégées",
+  "niveau": "C",
+  "regle": "Prévoir une semaine allégée régulière, avancée si les signaux de fatigue s'accumulent.",
+  "moteur": "Réduire le volume, garder une touche d'intensité. Déclenchement anticipé par M1.",
+  "parametres": [
+   {
+    "nom": "Fréquence",
+    "M": "toutes les 3 à 4 semaines",
+    "70.3": "toutes les 3 à 4 semaines",
+    "origine": "usage"
+   },
+   {
+    "nom": "Baisse de volume",
+    "M": "30 à 40 %",
+    "70.3": "30 à 40 %",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "33629972",
+    "constat": "En population générale, l'endurance se maintient jusqu'à 15 semaines avec un volume réduit de 33 à 66 % si l'intensité est gardée : alléger une semaine ne fait donc pas perdre la forme."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Je n'ai trouvé aucun essai direct sur le rythme 3:1 en endurance. C'est une convention prudente.",
+  "exclusions": "",
+  "idee_recue": "Le cycle « 3 semaines dures, 1 facile » est scientifiquement établi.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "V8",
+  "theme": "Volume et structure",
+  "titre": "Périodisation : simple avant tout",
+  "niveau": "B",
+  "regle": "Utiliser une progression classique : général, spécifique, affûtage. Réserver les blocs concentrés aux athlètes expérimentés.",
+  "moteur": "Trois phases. Option « bloc » seulement avec 2 ans de pratique et une bonne récupération.",
+  "parametres": [
+   {
+    "nom": "Général",
+    "M": "4 à 8 semaines",
+    "70.3": "8 à 12 semaines",
+    "origine": "usage"
+   },
+   {
+    "nom": "Spécifique",
+    "M": "6 à 8 semaines",
+    "70.3": "8 à 10 semaines",
+    "origine": "usage"
+   },
+   {
+    "nom": "Affûtage",
+    "M": "voir A1",
+    "70.3": "voir A1",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "31802956",
+    "constat": "Méta-analyse : petit avantage à la périodisation par blocs sur la VO2max (SMD 0.40) et la puissance maximale (0.28)."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Seulement six études regroupées, de faible qualité (PEDro moyen 3.7/10). C'est pourquoi la fiche reste en B malgré la méta-analyse.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "F1",
+  "theme": "Force",
+  "titre": "Musculation lourde",
+  "niveau": "A",
+  "regle": "Intégrer de la musculation lourde, introduite par une phase modérée. Elle améliore la performance sans changer la VO2max.",
+  "moteur": "12 semaines modérées, puis lourd. Réduire à 1 séance en bloc spécifique et arrêter 7 à 10 jours avant la course.",
+  "parametres": [
+   {
+    "nom": "Séances par semaine",
+    "M": "2 puis 1",
+    "70.3": "2 puis 1",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Phase modérée",
+    "M": "8 à 12 rép. à 75 % max",
+    "70.3": "8 à 12 rép. à 75 % max",
+    "origine": "etude"
+   },
+   {
+    "nom": "Phase lourde",
+    "M": "1 à 6 rép. à 85 % ou plus",
+    "70.3": "1 à 6 rép. à 85 % ou plus",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "38627351",
+    "constat": "Méta-analyse coureurs : effet modéré des charges lourdes (-0.469), plus fort en combinant les méthodes (-1.035)."
+   },
+   {
+    "pmid": "40632222",
+    "constat": "Méta-analyse cyclistes : performance améliorée (0.463), avec un faible niveau de certitude."
+   },
+   {
+    "pmid": "33571959",
+    "constat": "25 triathlètes longue distance, 26 semaines : économie à vélo et en course améliorées, sans prise de poids."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Certitude faible pour le vélo. L'essai triathlon est petit.",
+  "exclusions": "Douleur aiguë, absence d'apprentissage technique, problème médical non évalué.",
+  "idee_recue": "Les triathlètes doivent faire des séries longues et légères.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "F2",
+  "theme": "Force",
+  "titre": "Pliométrie à dose prudente",
+  "niveau": "B",
+  "regle": "Ajouter un peu de pliométrie, surtout chez les coureurs allant jusqu'à 12 km/h.",
+  "moteur": "Contacts limités, après une base de renforcement. Retirer en premier en cas de douleur au tendon ou au tibia.",
+  "parametres": [
+   {
+    "nom": "Séances par semaine",
+    "M": "1 à 2",
+    "70.3": "1 à 2",
+    "origine": "usage"
+   },
+   {
+    "nom": "Contacts par séance",
+    "M": "40 à 80",
+    "70.3": "40 à 80",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "38165636",
+    "constat": "Pliométrie et charges lourdes peuvent améliorer l'économie de course ; la pliométrie surtout aux vitesses ≤ 12.00 km/h."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "38627351",
+    "constat": "Sur la performance elle-même, l'effet de la pliométrie seule n'est pas significatif (p = 0.064)."
+   }
+  ],
+  "limites": "",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "F3",
+  "theme": "Force",
+  "titre": "Placement force / endurance",
+  "niveau": "A",
+  "regle": "Séparer la force et l'endurance d'au moins 3 heures quand c'est possible. Si c'est impossible, garder la séance : la force maximale n'en souffre pas.",
+  "moteur": "Préférer le même jour qu'une séance dure, à distance, pour protéger les jours faciles.",
+  "parametres": [
+   {
+    "nom": "Écart minimum visé",
+    "M": "3 h",
+    "70.3": "3 h",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "34757594",
+    "constat": "Méta-analyse, 43 études : pas d'effet négatif sur la force maximale ni l'hypertrophie ; force explosive un peu freinée (-0.28), surtout dans une même séance."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "L'étude mesure l'effet sur la force, pas sur l'endurance.",
+  "exclusions": "",
+  "idee_recue": "Le cardio annule les gains de musculation.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "F4",
+  "theme": "Force",
+  "titre": "La force n'est pas une assurance anti-blessure",
+  "niveau": "B",
+  "regle": "Justifier la musculation par la performance. Ne pas promettre qu'elle évite les blessures de course.",
+  "moteur": "Message de l'app : « pour être plus économe », jamais « pour éviter les blessures ».",
+  "parametres": [
+   {
+    "nom": "Promesse affichée",
+    "M": "aucune",
+    "70.3": "aucune",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "31642726",
+    "constat": "720 coureurs du marathon de New York : programme autonome sans effet sur les abandons pour blessure de surmenage (7.1 % contre 7.3 %)."
+   },
+   {
+    "pmid": "18337359",
+    "constat": "Militaires : 15 min, 3 fois par semaine, sans effet sur les blessures de surmenage."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Programmes légers et peu supervisés : un programme lourd et encadré n'est pas réfuté.",
+  "exclusions": "",
+  "idee_recue": "Le renforcement prévient les blessures du coureur.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "A1",
+  "theme": "Affûtage",
+  "titre": "Affûtage",
+  "niveau": "A",
+  "regle": "Réduire progressivement le volume de 41 à 60 %, en gardant l'intensité et la fréquence.",
+  "moteur": "Réduire la durée des séances, pas leur nombre. Garder des rappels courts à allure course.",
+  "parametres": [
+   {
+    "nom": "Durée",
+    "M": "7 à 10 jours",
+    "70.3": "10 à 14 jours",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Baisse de volume",
+    "M": "41 à 60 %",
+    "70.3": "41 à 60 %",
+    "origine": "etude"
+   },
+   {
+    "nom": "Intensité et fréquence",
+    "M": "maintenues",
+    "70.3": "maintenues",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "37163550",
+    "constat": "Méta-analyse de 14 études : contre-la-montre amélioré (SMD -0.45). Efficace avec 41-60 % de volume en moins et 21 jours au maximum."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "23707141",
+    "constat": "Amateurs sur half : aucune différence d'affûtage entre rapides et lents, mais beaucoup baissaient aussi l'intensité (44.9 %)."
+   }
+  ],
+  "limites": "La durée par distance est notre choix, dans la plage efficace.",
+  "exclusions": "",
+  "idee_recue": "Il faut se reposer complètement la dernière semaine.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "A2",
+  "theme": "Affûtage",
+  "titre": "Surcharge avant l'affûtage : avec prudence",
+  "niveau": "B",
+  "regle": "Une courte surcharge avant l'affûtage peut aider, mais il faut s'arrêter avant la baisse de performance.",
+  "moteur": "Facultatif. Interdit aux débutants. Annuler dès deux signaux rouges dans M1.",
+  "parametres": [
+   {
+    "nom": "Durée de surcharge",
+    "M": "1 semaine au plus",
+    "70.3": "1 à 2 semaines",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Hausse de charge",
+    "M": "10 à 20 %",
+    "70.3": "10 à 20 %",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "37163550",
+    "constat": "L'affûtage précédé d'une surcharge fait mieux que l'affûtage classique."
+   },
+   {
+    "pmid": "25134000",
+    "constat": "Triathlètes : meilleur gain chez les athlètes fatigués sans baisse de performance ; sur 10 infections relevées, 70 % concernaient les surmenés."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les doses des études étaient plus fortes ; les nôtres sont volontairement réduites.",
+  "exclusions": "Débutants, retour de blessure ou de maladie, sommeil dégradé.",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M1",
+  "theme": "Suivi et récupération",
+  "titre": "Questionnaire quotidien",
+  "niveau": "B",
+  "regle": "Fonder l'adaptation du plan d'abord sur le ressenti : fatigue, sommeil, courbatures, stress, humeur.",
+  "moteur": "5 questions notées de 1 à 5, comparées à la moyenne personnelle sur 28 jours. Un signal : alléger. Deux signaux sur 2 jours : remplacer par du facile ou du repos.",
+  "parametres": [
+   {
+    "nom": "Signal",
+    "M": "1,5 écart-type sous sa moyenne",
+    "70.3": "1,5 écart-type sous sa moyenne",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Temps demandé",
+    "M": "moins d'une minute",
+    "70.3": "moins d'une minute",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "26423706",
+    "constat": "Revue de 56 études : les mesures subjectives suivent la charge avec plus de sensibilité et de régularité que les mesures objectives."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Revue systématique sans méta-analyse, d'où le niveau B. Les seuils d'alerte sont les nôtres et devront être calibrés.",
+  "exclusions": "",
+  "idee_recue": "La montre sait mieux que toi si tu es fatigué.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M2",
+  "theme": "Suivi et récupération",
+  "titre": "Variabilité cardiaque (VFC)",
+  "niveau": "B",
+  "regle": "Utiliser la VFC comme second avis pour retarder une séance dure, jamais pour en ajouter.",
+  "moteur": "Moyenne sur 7 jours comparée à la plage habituelle. N'agit que si M1 ne contredit pas clairement.",
+  "parametres": [
+   {
+    "nom": "Fenêtre",
+    "M": "7 jours",
+    "70.3": "7 jours",
+    "origine": "usage"
+   },
+   {
+    "nom": "Historique minimum",
+    "M": "3 semaines",
+    "70.3": "3 semaines",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "33143175",
+    "constat": "Méta-analyse : avantage faible mais significatif sur la VO2max (0.187 par rapport au contrôle)."
+   },
+   {
+    "pmid": "34489178",
+    "constat": "Méta-analyse, 8 études : effet sur la performance petit et non significatif (g = 0.079), mais moins de non-répondeurs."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les deux méta-analyses divergent sur la VO2max. Le bénéfice réel est modeste.",
+  "exclusions": "",
+  "idee_recue": "La VFC décide de la séance du jour.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M3",
+  "theme": "Suivi et récupération",
+  "titre": "Mesurer la charge par la séance-RPE",
+  "niveau": "B",
+  "regle": "Calculer la charge avec la durée × le ressenti, comparable entre natation, vélo, course et musculation.",
+  "moteur": "charge = minutes × RPE (0-10), saisi environ 30 min après. Le TSS reste affiché à titre secondaire.",
+  "parametres": [
+   {
+    "nom": "Échelle",
+    "M": "0 à 10",
+    "70.3": "0 à 10",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "29163016",
+    "constat": "Revue : 36 études confirment la validité et la fiabilité de la méthode, dans plusieurs sports et à différents niveaux."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "40054482",
+    "constat": "Cyclistes semi-professionnels : aucune mesure de charge ne prédit à elle seule les progrès sur 8 semaines."
+   }
+  ],
+  "limites": "Aucun score de « forme » ne doit être présenté comme une prédiction.",
+  "exclusions": "",
+  "idee_recue": "La courbe CTL/TSB prédit la forme du jour J.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M4",
+  "theme": "Suivi et récupération",
+  "titre": "Détecter le surmenage",
+  "niveau": "C",
+  "regle": "Réagir à une baisse de performance durable avec fatigue anormale. Aucun marqueur unique ne fait le diagnostic.",
+  "moteur": "Performance en baisse sur 2 séances clés et M1 dégradé 7 jours : une semaine de récupération. Sans retour à la normale en 2 semaines : conseiller un médecin.",
+  "parametres": [
+   {
+    "nom": "Délai avant orientation médicale",
+    "M": "2 semaines",
+    "70.3": "2 semaines",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "23247672",
+    "constat": "Consensus européen et américain : aucun marqueur actuel ne remplit tous les critères ; il faut d'abord exclure maladie, déficit énergétique ou carence en fer."
+   },
+   {
+    "pmid": "25134000",
+    "constat": "Le surmenage fonctionnel s'accompagne de moins de gains et de plus d'infections."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "",
+  "exclusions": "L'app ne pose jamais de diagnostic.",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M5",
+  "theme": "Suivi et récupération",
+  "titre": "Sommeil",
+  "niveau": "B",
+  "regle": "Viser un sommeil suffisant selon le besoin personnel, et le prolonger avant les blocs durs et la course.",
+  "moteur": "Nuit très courte : remplacer l'intensité par du facile. Trois nuits prolongées avant la course.",
+  "parametres": [
+   {
+    "nom": "Repère",
+    "M": "plus de 8 h si possible",
+    "70.3": "plus de 8 h si possible",
+    "origine": "etude"
+   },
+   {
+    "nom": "Alerte",
+    "M": "moins de 6 h",
+    "70.3": "moins de 6 h",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "31246714",
+    "constat": "9 cyclistes et triathlètes : après 3 nuits prolongées (environ 8.4 h), contre-la-montre en 56.8 min contre 58.7 avec un sommeil normal ; 3 nuits restreintes l'ont dégradé."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "33144349",
+    "constat": "Consensus : une recommandation unique de 7-9 h n'est pas idéale, il faut individualiser. Sous 7 h, les infections respiratoires sont plus fréquentes."
+   }
+  ],
+  "limites": "Essai court et de petite taille.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M6",
+  "theme": "Suivi et récupération",
+  "titre": "Maladie",
+  "niveau": "C",
+  "regle": "Arrêter en cas de fièvre ou de symptômes généraux ou thoraciques. Reprendre progressivement après disparition de ces signes.",
+  "moteur": "Fièvre, douleur thoracique, essoufflement anormal, palpitations : arrêt et avis médical. Sinon facile et court. Ne jamais rattraper les séances.",
+  "parametres": [
+   {
+    "nom": "Reprise après fièvre",
+    "M": "24 h sans fièvre, puis 2 à 4 jours faciles",
+    "70.3": "24 h sans fièvre, puis 2 à 4 jours faciles",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "34789459",
+    "constat": "Revue de 54 études : les symptômes respiratoires durent 7.1 jours en moyenne ; environ 80 % des cas n'entraînent pas plus d'un jour d'arrêt."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les critères d'arrêt et de reprise viennent de l'usage clinique et non de cette revue. À faire valider par un médecin du sport avant toute mise en service.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M7",
+  "theme": "Suivi et récupération",
+  "titre": "Séances manquées et coupures",
+  "niveau": "B",
+  "regle": "Ne jamais rattraper. Après une coupure, reprendre plus bas selon sa durée. En période chargée, sauver l'intensité avant le volume.",
+  "moteur": "Moins de 4 jours : continuer. De 4 à 14 jours : revenir à 60-80 % du volume. Plus de 14 jours : recalculer le plan et refaire les tests.",
+  "parametres": [
+   {
+    "nom": "Entretien minimum",
+    "M": "2 séances par semaine, avec intensité",
+    "70.3": "2 séances par semaine, avec intensité",
+    "origine": "etude"
+   },
+   {
+    "nom": "Reprise après 4 à 14 jours",
+    "M": "60 à 80 % du volume",
+    "70.3": "60 à 80 % du volume",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "33629972",
+    "constat": "Population générale : endurance maintenue jusqu'à 15 semaines avec 2 séances par semaine, si l'intensité est conservée."
+   },
+   {
+    "pmid": "36017396",
+    "constat": "Méta-analyse chez des athlètes : l'arrêt court ou long réduit la VO2max ; garder un peu d'exercice limite la perte."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les auteurs précisent que les données manquent chez les athlètes pour la dose d'entretien.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "M8",
+  "theme": "Suivi et récupération",
+  "titre": "Bains froids",
+  "niveau": "A",
+  "regle": "Éviter les bains froids réguliers après la musculation. Aucun effet négatif démontré sur l'endurance.",
+  "moteur": "Ne pas proposer par défaut. Avertir si déclaré après une séance de force.",
+  "parametres": [
+   {
+    "nom": "Après la force",
+    "M": "à éviter",
+    "70.3": "à éviter",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "33146851",
+    "constat": "Méta-analyse, 8 études : effet négatif sur les gains de force (SMD -0.60), aucun effet sur les adaptations d'endurance."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "",
+  "exclusions": "",
+  "idee_recue": "Le bain froid aide toujours à progresser.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N1",
+  "theme": "Nutrition",
+  "titre": "Glucides pendant l'effort",
+  "niveau": "A",
+  "regle": "Consommer des glucides pendant la course et les séances longues ou dures. Au-delà de 60 g/h, mélanger glucose et fructose.",
+  "moteur": "Plan de course en g/h, réparti surtout sur le vélo. Plafonner à la dose déjà tolérée à l'entraînement.",
+  "parametres": [
+   {
+    "nom": "Cible en course",
+    "M": "40 à 60 g/h",
+    "70.3": "60 à 90 g/h",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Maximum, si toléré",
+    "M": "90 g/h sur le vélo",
+    "70.3": "120 g/h",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Mélange glucose + fructose",
+    "M": "au-delà de 60 g/h",
+    "70.3": "oui",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "37449467",
+    "constat": "Méta-analyse, 136 études : les glucides améliorent la performance, d'autant plus que l'effort dure."
+   },
+   {
+    "pmid": "22968309",
+    "constat": "Effort d'environ 160 min : meilleur résultat vers 78 g/h, rendements décroissants ensuite."
+   },
+   {
+    "pmid": "22616665",
+    "constat": "M simulé : boisson très glucidique à vélo (1.8 g/min) et 10 km suivant 4.0 % plus rapide, sans plus de gêne digestive."
+   },
+   {
+    "pmid": "24791914",
+    "constat": "Repères : jusqu'à 60 g/h pour 2 à 3 h, environ 90 g/h pour l'ultra-endurance, avec plusieurs types de glucides."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "37449467",
+    "constat": "Dans cette même méta-analyse, la dose ne modifie pas la taille de l'effet."
+   },
+   {
+    "pmid": "41759826",
+    "constat": "L'intérêt de 120 à 200 g/h n'est pas étayé ; 120 g/h serait la limite haute, chez des athlètes entraînés."
+   }
+  ],
+  "limites": "L'étude sur le M simulé ne compte que 10 personnes.",
+  "exclusions": "Diabète ou trouble digestif : avis médical.",
+  "idee_recue": "Tout le monde doit viser 120 g/h.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N2",
+  "theme": "Nutrition",
+  "titre": "Entraîner l'intestin",
+  "niveau": "B",
+  "regle": "Répéter le plan nutritionnel de course à l'entraînement avant l'épreuve.",
+  "moteur": "Monter par paliers de 10 à 15 g/h sur les sorties longues. Aucun produit nouveau le jour J.",
+  "parametres": [
+   {
+    "nom": "Début",
+    "M": "4 semaines avant",
+    "70.3": "6 à 8 semaines avant",
+    "origine": "usage"
+   },
+   {
+    "nom": "Durée minimum",
+    "M": "2 semaines",
+    "70.3": "2 semaines",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "37061651",
+    "constat": "Revue : 2 semaines de glucides répétés à l'effort ont réduit l'inconfort digestif de 47 % et la malabsorption de 45 à 54 % dans certaines études."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Très peu d'études, résultats parfois incertains.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N3",
+  "theme": "Nutrition",
+  "titre": "Recharge glucidique",
+  "niveau": "B",
+  "regle": "Recharger en glucides la veille d'un 70.3, en réduisant l'activité. Pour un M, manger riche en glucides suffit.",
+  "moteur": "Calculer les grammes selon le poids et proposer des menus pauvres en fibres.",
+  "parametres": [
+   {
+    "nom": "Dose par jour",
+    "M": "6 à 8 g/kg",
+    "70.3": "8 à 10 g/kg",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Durée",
+    "M": "1 jour",
+    "70.3": "1 à 2 jours",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "12111292",
+    "constat": "Une seule journée à 10 g/kg, sans exercice, suffit à atteindre le glycogène maximal chez des hommes entraînés."
+   },
+   {
+    "pmid": "9291549",
+    "constat": "La surcompensation aide surtout au-delà de 90 min d'effort : performance améliorée de 2 à 3 %."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Données anciennes, surtout masculines. Gêne digestive possible : à tester avant une sortie longue.",
+  "exclusions": "Diabète, antécédent de trouble alimentaire : suivi professionnel.",
+  "idee_recue": "Il faut une semaine de régime dissocié.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N4",
+  "theme": "Nutrition",
+  "titre": "Hydratation : boire à la soif",
+  "niveau": "A",
+  "regle": "Boire selon la soif, sans se forcer. Ne jamais prendre de poids pendant l'épreuve.",
+  "moteur": "Prévoir l'accès aux boissons, pas un volume obligatoire. Alerte si le volume prévu dépasse la perte sudorale estimée.",
+  "parametres": [
+   {
+    "nom": "Conduite",
+    "M": "à la soif",
+    "70.3": "à la soif",
+    "origine": "etude"
+   },
+   {
+    "nom": "Prise de poids tolérée",
+    "M": "aucune",
+    "70.3": "aucune",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "21454440",
+    "constat": "Méta-analyse cycliste : perdre jusqu'à 4 % du poids n'altère pas le contre-la-montre en conditions réelles ; boire à la soif fait mieux que boire moins (+5.2 %)."
+   },
+   {
+    "pmid": "22763119",
+    "constat": "La règle des 2 % vient de protocoles à intensité fixe et ne s'applique pas aux épreuves réelles."
+   },
+   {
+    "pmid": "35265650",
+    "constat": "Marathon de montagne et Ironman : avec la consigne de boire à la soif, un seul finisher analysé par course était en légère hyponatrémie (134 mmol/l)."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Par forte chaleur et sur 5 à 7 h, un repère personnel de sudation reste utile.",
+  "exclusions": "Maladie rénale ou cardiaque : avis médical.",
+  "idee_recue": "Il faut boire avant d'avoir soif et ne jamais perdre 2 % de son poids.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N5",
+  "theme": "Nutrition",
+  "titre": "Sodium",
+  "niveau": "C",
+  "regle": "Apporter du sodium sur 70.3 si l'on transpire beaucoup ou salé. Facultatif sur M.",
+  "moteur": "Proposer 300 à 600 mg/h sur 70.3. Rappeler que le sel ne protège pas d'un excès d'eau.",
+  "parametres": [
+   {
+    "nom": "Sodium",
+    "M": "facultatif",
+    "70.3": "300 à 600 mg/h",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "25683094",
+    "constat": "26 triathlètes sur un vrai half : temps total plus court avec du sel (113 mmol de sodium, environ 2,6 g), p = 0.04."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Un seul petit essai, à confirmer.",
+  "exclusions": "Hypertension ou maladie rénale : avis médical.",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N6",
+  "theme": "Nutrition",
+  "titre": "Caféine",
+  "niveau": "A",
+  "regle": "La caféine améliore un peu l'endurance. Commencer par environ 3 mg/kg, testés à l'entraînement.",
+  "moteur": "Calcul selon le poids. Proposer moitié avant, moitié en course sur 70.3.",
+  "parametres": [
+   {
+    "nom": "Dose",
+    "M": "3 mg/kg",
+    "70.3": "3 mg/kg, fractionnés",
+    "origine": "etude"
+   },
+   {
+    "nom": "Maximum",
+    "M": "6 mg/kg",
+    "70.3": "6 mg/kg",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "29876876",
+    "constat": "Méta-analyse de 46 études, 3-6 mg/kg : contre-la-montre 2.22 % plus rapide en moyenne, avec des réponses très variables."
+   },
+   {
+    "pmid": "41374083",
+    "constat": "Méta-analyse en réseau, 48 études : environ 3 mg/kg en gélules est l'option la mieux classée."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "42356375",
+    "constat": "Une méta-analyse de 2026 trouve un effet plus marqué avec 4-6 mg/kg (-0.52 contre -0.27)."
+   }
+  ],
+  "limites": "",
+  "exclusions": "Grossesse, trouble du rythme, anxiété, certains médicaments : avis médical.",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N7",
+  "theme": "Nutrition",
+  "titre": "Protéines",
+  "niveau": "C",
+  "regle": "Viser environ 1,8 g/kg par jour, répartis sur la journée.",
+  "moteur": "Repère quotidien, sans suivi calorique obligatoire.",
+  "parametres": [
+   {
+    "nom": "Par jour",
+    "M": "1,8 g/kg",
+    "70.3": "1,8 g/kg",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "40117058",
+    "constat": "Revue : environ 1.8 g/kg par jour, davantage les jours de repos ou pauvres en glucides ; ajouter des protéines aux glucides pendant l'effort n'améliore pas la performance."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "",
+  "exclusions": "Maladie rénale : avis médical.",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N8",
+  "theme": "Nutrition",
+  "titre": "Autres compléments",
+  "niveau": "B",
+  "regle": "Aucun autre complément n'est proposé par défaut. Le nitrate est une option ; le bicarbonate est peu pertinent ici.",
+  "moteur": "Masqué par défaut. Rappel du risque de dopage accidentel.",
+  "parametres": [
+   {
+    "nom": "Nitrate",
+    "M": "facultatif, 6 mmol/j ou plus pendant plus de 3 jours",
+    "70.3": "facultatif, 6 mmol/j ou plus pendant plus de 3 jours",
+    "origine": "etude"
+   },
+   {
+    "nom": "Bicarbonate",
+    "M": "non proposé",
+    "70.3": "non proposé",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "40085422",
+    "constat": "Synthèse de 20 revues : le nitrate allonge le temps jusqu'à épuisement (SMD 0.33), mais pas toutes les mesures de performance, surtout à 6 mmol par jour ou plus pendant plus de 3 jours."
+   },
+   {
+    "pmid": "34503527",
+    "constat": "Bicarbonate : effets digestifs fréquemment signalés, pouvant nuire à la performance."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "40085422",
+    "constat": "La plupart des revues incluses sont de qualité faible à très faible."
+   }
+  ],
+  "limites": "",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "N9",
+  "theme": "Nutrition",
+  "titre": "Déficit énergétique (REDs)",
+  "niveau": "C",
+  "regle": "Ne jamais prescrire de perte de poids en bloc spécifique ni avant la course. Repérer les signes de déficit énergétique.",
+  "moteur": "Questions de dépistage. Aménorrhée, fracture de fatigue ou fatigue chronique : suspendre l'intensité et orienter vers un médecin.",
+  "parametres": [
+   {
+    "nom": "Perte de poids en bloc spécifique",
+    "M": "interdite",
+    "70.3": "interdite",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "37752011",
+    "constat": "Consensus du CIO 2023 : modèle du REDs chez les femmes et les hommes, rôle croissant du manque de glucides, outil clinique d'évaluation du risque."
+   },
+   {
+    "pmid": "33516745",
+    "constat": "Ironman amateur : une perte de poids involontaire la semaine précédente allait avec un temps moins bon (12:42 contre 11:23)."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "",
+  "exclusions": "Antécédent de trouble alimentaire : masquer tout objectif de poids.",
+  "idee_recue": "Plus léger veut dire plus rapide.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "C1",
+  "theme": "Course",
+  "titre": "Natation : aspiration et départ maîtrisé",
+  "niveau": "B",
+  "regle": "Nager dans les pieds d'un autre dès que possible. Ne pas chercher à économiser à tout prix au prix d'une natation trop lente.",
+  "moteur": "Conseil de course. Séances en groupe et en eau libre dans le bloc spécifique.",
+  "parametres": [
+   {
+    "nom": "Intensité",
+    "M": "proche de la CSS",
+    "70.3": "CSS + 3 à 6 s/100 m",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "12972885",
+    "constat": "8 triathlètes : nager en aspiration améliore l'efficacité à vélo ensuite (+4.8 %)."
+   },
+   {
+    "pmid": "26915484",
+    "constat": "Sprint simulé : départ rapide puis ralentissement progressif, pour un total plus court qu'à allure régulière (65.9 contre 67.7 min)."
+   },
+   {
+    "pmid": "41343068",
+    "constat": "Amateurs sur sprint : nager sous la vitesse critique dégrade le total chez les femmes, sans différence chez les hommes."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Presque tout vient de formats sprint (750 m). L'extension au M et surtout au 70.3 est incertaine.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "C2",
+  "theme": "Course",
+  "titre": "Vélo : régularité avant tout",
+  "niveau": "B",
+  "regle": "Rouler à puissance régulière, en évitant les relances. Garder de la marge pour la course à pied.",
+  "moteur": "Cible de puissance par segment, plafond en côte. Ajuster la cible à la durée de vélo estimée et au niveau.",
+  "parametres": [
+   {
+    "nom": "Intensité cible",
+    "M": "85 à 92 % du seuil 2",
+    "70.3": "75 à 83 % du seuil 2",
+    "origine": "usage"
+   },
+   {
+    "nom": "Plafond en côte",
+    "M": "105 %",
+    "70.3": "95 %",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "23347994",
+    "constat": "Après 1 h de vélo à puissance moyenne égale, le 9.3 km a été 42 ± 37 s plus lent quand la puissance variait."
+   },
+   {
+    "pmid": "24016097",
+    "constat": "À puissance variable, le lactate à vélo et au début de la course est plus élevé."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "35871903",
+    "constat": "Revue : l'effet de l'intensité ou de la cadence à vélo sur la course reste contradictoire."
+   }
+  ],
+  "limites": "Je n'ai trouvé aucun essai fixant le bon pourcentage du seuil. Ces cibles sont de l'usage, à calibrer avec tes courses.",
+  "exclusions": "Épreuves avec aspiration autorisée : les variations sont imposées par le groupe.",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "C3",
+  "theme": "Course",
+  "titre": "Course à pied : partir sans excès",
+  "niveau": "C",
+  "regle": "Commencer légèrement sous l'allure cible, puis stabiliser au ressenti.",
+  "moteur": "Allure cible issue des enchaînements, pas d'un chrono isolé. Premier kilomètre plafonné.",
+  "parametres": [
+   {
+    "nom": "Premier kilomètre",
+    "M": "5 à 10 s/km plus lent",
+    "70.3": "10 à 15 s/km plus lent",
+    "origine": "usage"
+   },
+   {
+    "nom": "Ralentissement prévu face à la course seule",
+    "M": "3 à 6 %",
+    "70.3": "6 à 12 %",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "25557388",
+    "constat": "En course réelle, les triathlètes ralentissent au fil de la course à pied sur M et half."
+   },
+   {
+    "pmid": "24016097",
+    "constat": "La capacité de course mesurée seule ne reflète pas celle d'après vélo."
+   },
+   {
+    "pmid": "35511416",
+    "constat": "Marathon : ceux dont le cœur dérive le moins et le plus tard courent plus vite."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Aucune de ces études ne prouve qu'un départ prudent est optimal. Les écarts sont à calibrer.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "C4",
+  "theme": "Course",
+  "titre": "Chaleur",
+  "niveau": "A",
+  "regle": "Si la course est chaude, s'acclimater 1 à 2 semaines, avec au moins 60 min d'exercice à la chaleur par jour.",
+  "moteur": "Déclencher si la météo prévue dépasse d'au moins 8 °C les conditions d'entraînement. Réduire l'intensité des premiers jours et la cible de course.",
+  "parametres": [
+   {
+    "nom": "Durée",
+    "M": "7 à 14 jours",
+    "70.3": "10 à 14 jours",
+    "origine": "etude"
+   },
+   {
+    "nom": "Par jour",
+    "M": "60 min ou plus",
+    "70.3": "60 min ou plus",
+    "origine": "etude"
+   },
+   {
+    "nom": "Déclenchement",
+    "M": "écart de 8 °C",
+    "70.3": "écart de 8 °C",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "27106556",
+    "constat": "Méta-analyse : bénéfice modéré sur la performance à la chaleur ; effets plus grands au-delà de 14 jours."
+   },
+   {
+    "pmid": "26069301",
+    "constat": "Consensus : séances d'au moins 60 min par jour, idéalement 2 semaines ; la majorité des bénéfices dure 2 à 4 semaines."
+   },
+   {
+    "pmid": "23506436",
+    "constat": "M simulé à 32-34 °C : glace pilée à vélo, et 10 km plus rapide (43.4 contre 44.6 min)."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "39762944",
+    "constat": "Sauna ou bain chaud après l'effort : effet incertain, preuves de faible à très faible qualité."
+   }
+  ],
+  "limites": "",
+  "exclusions": "Antécédent de coup de chaleur, maladie cardiaque, grossesse : avis médical.",
+  "idee_recue": "Le sauna remplace l'entraînement à la chaleur.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "C5",
+  "theme": "Course",
+  "titre": "Combinaison néoprène",
+  "niveau": "B",
+  "regle": "La porter quand le règlement l'autorise, après plusieurs essais en eau libre.",
+  "moteur": "Programmer au moins 3 nages en combinaison. Vérifier le règlement de l'épreuve.",
+  "parametres": [
+   {
+    "nom": "Essais avant la course",
+    "M": "3",
+    "70.3": "3",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "34311439",
+    "constat": "Revue de 17 études : gains allant jusqu'à 11 %, surtout par la flottabilité et la moindre traînée. L'ampleur réelle reste discutée."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "11 % est un maximum observé, pas un gain attendu.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "C6",
+  "theme": "Course",
+  "titre": "Chaussures à plaque et mousse moderne",
+  "niveau": "A",
+  "regle": "Elles améliorent l'économie et le chrono. Les introduire progressivement.",
+  "moteur": "Simple conseil. Au moins 3 séances avec la paire de course.",
+  "parametres": [
+   {
+    "nom": "Séances d'adaptation",
+    "M": "3 ou plus",
+    "70.3": "3 ou plus",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "40527489",
+    "constat": "Méta-analyse, 17 essais, 281 participants : moindre coût énergétique (g = -0.35) et meilleur contre-la-montre (g = -0.23)."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "L'effet tend à croître avec la vitesse, de façon non significative. Réponse individuelle variable.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "P1",
+  "theme": "Individualisation et sécurité",
+  "titre": "Âge",
+  "niveau": "C",
+  "regle": "Adapter à la récupération observée, pas à l'âge seul. Préserver l'intensité et la force avec l'âge.",
+  "moteur": "Après 50 ans : proposer d'office plus d'espacement entre séances dures, puis ajuster selon M1.",
+  "parametres": [
+   {
+    "nom": "Espacement après 50 ans",
+    "M": "48 à 72 h",
+    "70.3": "48 à 72 h",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "32213839",
+    "constat": "840 100 résultats en 70.3 : le déclin global commence vers 32 ans chez les hommes et 31 ans chez les femmes."
+   },
+   {
+    "pmid": "17717011",
+    "constat": "Le recul lié à l'âge passe surtout par la VO2max et par la baisse du volume et de l'intensité ; l'économie ne change pas."
+   }
+  ],
+  "contre_preuves": [
+   {
+    "pmid": "21853306",
+    "constat": "Après un M, la fatigue à 24 h semble indépendante de l'âge chez des athlètes bien entraînés."
+   }
+  ],
+  "limites": "",
+  "exclusions": "",
+  "idee_recue": "Après 50 ans, il faut abandonner l'intensité.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "P2",
+  "theme": "Individualisation et sécurité",
+  "titre": "Cycle menstruel",
+  "niveau": "B",
+  "regle": "Ne pas imposer un plan calé sur les phases du cycle. Laisser l'athlète noter ses symptômes et adapter selon sa réponse.",
+  "moteur": "Suivi facultatif et privé. Les symptômes alimentent M1. Une disparition des règles déclenche N9.",
+  "parametres": [
+   {
+    "nom": "Calage automatique sur les phases",
+    "M": "non",
+    "70.3": "non",
+    "origine": "etude"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "32661839",
+    "constat": "Méta-analyse : baisse de performance tout au plus triviale en début de cycle (effet -0.06) ; qualité faible, approche personnalisée recommandée."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "",
+  "exclusions": "",
+  "idee_recue": "Il faut caler l'entraînement de toutes les femmes sur leur cycle.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "P3",
+  "theme": "Individualisation et sécurité",
+  "titre": "Faisabilité de l'objectif",
+  "niveau": "B",
+  "regle": "Donner une fourchette de temps et une probabilité, jamais un chrono garanti. L'actualiser après chaque test.",
+  "moteur": "Additionner les trois sports à partir des seuils et des enchaînements. Élargir la fourchette sans course de référence.",
+  "parametres": [
+   {
+    "nom": "Fourchette initiale",
+    "M": "± 6 %",
+    "70.3": "± 8 %",
+    "origine": "extrapolation"
+   },
+   {
+    "nom": "Fourchette en fin de préparation",
+    "M": "± 3 %",
+    "70.3": "± 4 %",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "23707141",
+    "constat": "Half : âge, meilleur temps antérieur, objectif et importance accordée expliquent 58 % des écarts de temps."
+   },
+   {
+    "pmid": "32738318",
+    "constat": "M : vitesse maximale aérobie, expérience et masse maigre prédisent le temps total."
+   },
+   {
+    "pmid": "31523317",
+    "constat": "Même plan, réponses différentes : les plus entraînés progressent moins."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Les fourchettes sont des hypothèses, à remplacer par l'erreur réelle mesurée dans l'app.",
+  "exclusions": "",
+  "idee_recue": "Un bon plan garantit un chrono.",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "P4",
+  "theme": "Individualisation et sécurité",
+  "titre": "Dépistage avant de commencer",
+  "niveau": "C",
+  "regle": "Vérifier l'activité actuelle, les symptômes ou maladies connues et l'intensité visée avant tout plan.",
+  "moteur": "Questionnaire obligatoire. Symptôme ou maladie cardiovasculaire, métabolique ou rénale : pas d'intensité sans avis médical.",
+  "parametres": [
+   {
+    "nom": "Questionnaire",
+    "M": "obligatoire",
+    "70.3": "obligatoire",
+    "origine": "etude"
+   },
+   {
+    "nom": "Avis médical conseillé d'office",
+    "M": "hommes de 60 ans et plus, ou symptômes",
+    "70.3": "hommes de 60 ans et plus, ou symptômes",
+    "origine": "extrapolation"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "26473759",
+    "constat": "Modèle de l'ACSM fondé sur trois facteurs : activité actuelle, symptômes ou maladies, intensité souhaitée."
+   },
+   {
+    "pmid": "28975231",
+    "constat": "Triathlons américains : 1.74 décès ou arrêt cardiaque pour 100 000 participants, mais 18.6 chez les hommes de 60 ans et plus."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "Ne remplace pas un examen médical ni les exigences de l'organisateur.",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ },
+ {
+  "id": "P5",
+  "theme": "Individualisation et sécurité",
+  "titre": "Sécurité en natation",
+  "niveau": "C",
+  "regle": "Ne jamais nager seul en eau libre. S'arrêter et demander de l'aide en cas d'essoufflement anormal, de toux ou de crachats rosés.",
+  "moteur": "Message affiché avant chaque séance d'eau libre. Symptôme déclaré : bloquer la natation jusqu'à un avis médical.",
+  "parametres": [
+   {
+    "nom": "Nage seul en eau libre",
+    "M": "interdite",
+    "70.3": "interdite",
+    "origine": "usage"
+   }
+  ],
+  "preuves": [
+   {
+    "pmid": "28975231",
+    "constat": "La plupart des morts subites en triathlon surviennent pendant la natation."
+   },
+   {
+    "pmid": "20887912",
+    "constat": "Symptômes compatibles avec un œdème pulmonaire chez 1.4 % des triathlètes sondés ; liés à l'hypertension, au sexe féminin, au half ou plus long et à l'huile de poisson."
+   },
+   {
+    "pmid": "42539943",
+    "constat": "Revue 2026 : prévalence inférieure à 1.5 %, cas décrits surtout sur 70.3 et Ironman."
+   }
+  ],
+  "contre_preuves": [],
+  "limites": "",
+  "exclusions": "",
+  "idee_recue": "",
+  "relu_par_un_coach": false
+ }
+]
